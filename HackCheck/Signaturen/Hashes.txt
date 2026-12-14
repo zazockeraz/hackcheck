@@ -1,0 +1,13 @@
+# HackCheck - Liste bekannter boesartiger Datei-Hashes (SHA256)
+# ----------------------------------------------------------------------
+# Eine Zeile pro Hash. Zeilen mit '#' und Leerzeilen werden ignoriert.
+# Optional: nach dem Hash (durch Leerzeichen/Tab getrennt) eine Beschreibung.
+#
+# So erweitern Sie die Liste:
+#   1. Verdaechtige Datei bei https://www.virustotal.com pruefen.
+#   2. Wird sie als schaedlich erkannt, den SHA256-Hash hier einfuegen.
+#      Hash der eigenen Datei bilden:  Get-FileHash <Datei> -Algorithm SHA256
+#   3. Optional eigene Threat-Intel-Hashes (z.B. aus IoC-Feeds) ergaenzen.
+#
+# Beispiel (auskommentiert):
+# 275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f  EICAR-Testdatei

@@ -1,0 +1,10 @@
+# Scan-Berichte enthalten Daten des untersuchten Rechners -> nie veröffentlichen
+HackCheck/Reports/
+*.log
+
+# Fremdwerkzeuge werden nicht mitverteilt (Lizenzen der Hersteller), nur die Anleitung
+Tools/*
+!Tools/README.md
+
+# Editor
+.vscode/

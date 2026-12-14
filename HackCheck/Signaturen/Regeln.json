@@ -1,0 +1,112 @@
+﻿{
+    "version":  "1.0",
+    "erstellt":  "2026-07-05",
+    "hinweis":  "Muster sind base64-kodiert (UTF-8). Erweiterbar. Text wird ASCII UND UTF-16 (wide), case-insensitiv gesucht.",
+    "regeln":  [
+                   {
+                       "name":  "Mimikatz_Credential_Theft",
+                       "familie":  "Credential Theft",
+                       "schwere":  "Kritisch",
+                       "mindestTreffer":  2,
+                       "beschreibung":  "Signaturen des Passwort-Auslese-Tools Mimikatz.",
+                       "muster":  [
+                                      "c2VrdXJsc2E6OmxvZ29ucGFzc3dvcmRz",
+                                      "Z2VudGlsa2l3aQ==",
+                                      "bWltaWthdHo=",
+                                      "c2VrdXJsc2E6Og=="
+                                  ]
+                   },
+                   {
+                       "name":  "CobaltStrike_Beacon",
+                       "familie":  "C2 Framework",
+                       "schwere":  "Kritisch",
+                       "mindestTreffer":  2,
+                       "beschreibung":  "Indikatoren des Cobalt-Strike-Beacon (verbreitetes Angreifer-C2).",
+                       "muster":  [
+                                      "YmVhY29uLmRsbA==",
+                                      "YmVhY29uLng2NC5kbGw=",
+                                      "UmVmbGVjdGl2ZUxvYWRlcg==",
+                                      "XFwuXHBpcGVcbXNhZ2VudF8=",
+                                      "JXMgYXMgJXNcJXM6ICVk"
+                                  ]
+                   },
+                   {
+                       "name":  "Meterpreter_Metasploit",
+                       "familie":  "C2 Framework",
+                       "schwere":  "Kritisch",
+                       "mindestTreffer":  2,
+                       "beschreibung":  "Metasploit/Meterpreter-Payload-Signaturen.",
+                       "muster":  [
+                                      "bWV0c3J2LmRsbA==",
+                                      "bWV0ZXJwcmV0ZXI=",
+                                      "c3RkYXBpX3N5c19wcm9jZXNz",
+                                      "Y29yZV9jaGFubmVsX29wZW4="
+                                  ]
+                   },
+                   {
+                       "name":  "PowerShell_Offensive_Toolkit",
+                       "familie":  "Offensive PowerShell",
+                       "schwere":  "Hoch",
+                       "mindestTreffer":  1,
+                       "beschreibung":  "Angriffs-Frameworks/AMSI-Bypass in PowerShell-Skripten.",
+                       "muster":  [
+                                      "SW52b2tlLU1pbWlrYXR6",
+                                      "SW52b2tlLU9iZnVzY2F0aW9u",
+                                      "YW1zaUluaXRGYWlsZWQ=",
+                                      "SW52b2tlLVNoZWxsY29kZQ==",
+                                      "SW52b2tlLURsbEluamVjdGlvbg==",
+                                      "U3lzdGVtLk1hbmFnZW1lbnQuQXV0b21hdGlvbi5BbXNpVXRpbHM="
+                                  ]
+                   },
+                   {
+                       "name":  "Webshell_Generic",
+                       "familie":  "Webshell",
+                       "schwere":  "Hoch",
+                       "mindestTreffer":  1,
+                       "beschreibung":  "Merkmale gaengiger PHP-/ASPX-Webshells.",
+                       "muster":  [
+                                      "ZXZhbChiYXNlNjRfZGVjb2RlKA==",
+                                      "Yzk5c2hlbGw=",
+                                      "cjU3c2hlbGw=",
+                                      "Q2hpbmEgQ2hvcHBlcg==",
+                                      "RmlsZXNNYW4="
+                                  ]
+                   },
+                   {
+                       "name":  "njRAT_Bladabindi",
+                       "familie":  "RAT",
+                       "schwere":  "Hoch",
+                       "mindestTreffer":  1,
+                       "beschreibung":  "njRAT/Bladabindi-Fernsteuerungstrojaner.",
+                       "muster":  [
+                                      "bmpyYXQ=",
+                                      "QmxhZGFiaW5kaQ==",
+                                      "bmpxOA=="
+                                  ]
+                   },
+                   {
+                       "name":  "Quasar_AsyncRAT",
+                       "familie":  "RAT",
+                       "schwere":  "Hoch",
+                       "mindestTreffer":  1,
+                       "beschreibung":  "Quasar/AsyncRAT-Familien (haeufige Open-Source-RATs).",
+                       "muster":  [
+                                      "UXVhc2FyLkNvbW1vbg==",
+                                      "QXN5bmNSQVQ=",
+                                      "RG9HZXRTY3JlZW4="
+                                  ]
+                   },
+                   {
+                       "name":  "UPX_Packer",
+                       "familie":  "Packer (Info)",
+                       "schwere":  "Info",
+                       "mindestTreffer":  2,
+                       "beschreibung":  "Datei ist mit UPX gepackt - fuer sich unauffaellig, aber bei Malware haeufig.",
+                       "muster":  [
+                                      "VVBYIQ==",
+                                      "VVBYMA==",
+                                      "VVBYMQ=="
+                                  ]
+                   }
+               ]
+}
